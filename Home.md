@@ -2,21 +2,19 @@ Welcome to the KK-AI-ChatBot wiki!
 
 <img width="510" alt="KK-AI-ChatBot-Demo--HackCT" src="https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/a7c75fe8-847e-4e62-82fe-67f0f3e037ad">
 
-<img width="1440" alt="Screenshot 2023-09-17 at 1 35 29 PM" src="https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/df06889f-03c8-4fd6-a4bc-55249e7e6998">
+![hackCT-demo](https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/1ba39889-c823-424a-bf92-27b4fdb42273)
 
-<img width="1440" alt="Screenshot 2023-09-17 at 1 35 33 PM" src="https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/2386aad0-f6e1-49d8-8b6a-0efd68497318">
+![hackCT-demo-2](https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/619299be-8e45-4981-abb7-866feb593008)
 
-<img width="1440" alt="Screenshot 2023-09-17 at 1 35 35 PM" src="https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/b891229d-0bcf-47f6-98c1-8a84b1fc5d18">
+![hackCT-demo-3](https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/82606704-87cc-474f-b254-a94a9a97637d)
 
-<img width="1440" alt="Screenshot 2023-09-17 at 1 35 36 PM" src="https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/30c51512-3f44-4a2f-88d8-2c9d2d0c1853">
+![hackCT-demo-4](https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/f7551b05-0b08-4733-a9df-69eb4681a3bd)
 
-<img width="1440" alt="Screenshot 2023-09-17 at 1 35 37 PM" src="https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/52b07918-6968-407b-bb50-3ccf7e5754b3">
+![hackCT-demo-5](https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/aa29aaf3-2264-4155-a76c-0e110b17fc76)
 
-<img width="1440" alt="Screenshot 2023-09-17 at 1 35 38 PM" src="https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/28865aa1-f24a-47fe-bff3-52bb7eea72cc">
+![hackCT-demo-6](https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/56f77e32-652a-41d8-9840-0f3f8488308b)
 
-<img width="1440" alt="Screenshot 2023-09-17 at 1 35 40 PM" src="https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/0ea33f48-c789-4e23-90bb-cd052325cd84">
-
-
+![hackCT-demo-7](https://github.com/Transportation-Hackathon-2023/KK-AI-ChatBot/assets/140290088/fcfb79be-3ac1-4cff-b83b-35104d941a07)
 
 
 
